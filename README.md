@@ -77,10 +77,21 @@ A tool must meet most of the following to be listed:
 |------|-------------|
 | [gh](https://github.com/cli/cli) | GitHub CLI. Repos, PRs, issues, actions, releases, and raw API access. `--json` on most commands with built-in `--jq` filtering. |
 | [glab](https://gitlab.com/gitlab-org/cli) | GitLab CLI. MRs, issues, pipelines, releases. JSON output supported. The GitLab counterpart to `gh`. |
+| [dws (钉钉)](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli) | DingTalk Workspace CLI. Unifies 15+ DingTalk capabilities (contacts, calendar, tasks, approvals, attendance, messaging) into one CLI. Structured JSON output. Pre-built agent skills for Claude Code, Cursor, and Windsurf. |
+| [lark-cli (飞书)](https://github.com/larksuite/cli) | Official Lark/Feishu CLI. 200+ commands covering Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, and Meetings. JSON default output with ndjson/CSV/table options. Ships 19 AI Agent Skills. Explicitly designed for agent workflows. |
+| [ncm-cli (网易云音乐)](https://github.com/NetEase/skills) | NetEase Cloud Music CLI. Search, playback control, playlist management, and daily recommendations via terminal. Integrated with OpenClaw/ClawHub as agent skills. |
+| [meitu-cli (美图)](https://www.miraclevision.com/open-claw/docs) | Meitu AI imaging CLI. 8 AI skills: video motion transfer, image editing/generation, super-resolution, AI outfit changing, image-to-video, intelligent resizing, and cutout. Available on ClawHub. |
+| [obsidian](https://obsidian.md/cli) | Obsidian CLI (v1.12+). Create, read, search notes and query tasks/tags/links/properties from the terminal. Official [obsidian-skills](https://github.com/kepano/obsidian-skills) repo provides 5 skills for Claude Code. |
 | [googleworkspace/cli](https://github.com/googleworkspace/cli) | Google Workspace CLI, explicitly built for humans and AI agents. Structured JSON output across Gmail, Drive, Calendar, Docs, and more. |
 | [aws](https://github.com/aws/aws-cli) | AWS CLI. JSON/YAML/table output modes, JMESPath `--query` filtering. Covers every AWS service. |
 | [gcloud](https://cloud.google.com/sdk/gcloud) | Google Cloud CLI. `--format=json`, `--filter`, `--flatten` for structured output. |
 | [az](https://github.com/Azure/azure-cli) | Azure CLI. JSON output by default, JMESPath `--query` filtering. |
+| [supabase](https://github.com/supabase/cli) | Supabase CLI. Manage Postgres migrations, run local dev stack, deploy Edge Functions, generate TypeScript types from schema. Global `-o json/yaml/toml` flag applies to all commands. |
+| [stripe](https://github.com/stripe/stripe-cli) | Stripe CLI. Trigger API calls, forward webhooks locally, tail event logs. `--format json` for structured output on resource commands, pipeable to `jq`. |
+| [vercel](https://github.com/vercel/vercel) | Vercel CLI. Deploy projects, manage env vars, domains, and deployments. `vercel api` for raw authenticated REST calls returning JSON. Includes `vercel mcp` for MCP client setup. |
+| [wrangler](https://github.com/cloudflare/workers-sdk) | Cloudflare Workers CLI. Develop, configure, and deploy Workers, KV, D1, R2, and Pages. `--json` flag on select commands; being expanded incrementally. |
+| [shopify](https://github.com/Shopify/cli) | Shopify CLI. Initialize, build, and deploy Shopify apps, extensions, Functions, and themes. `--json` flag on theme commands returns structured deployment metadata. |
+| [netlify](https://github.com/netlify/cli) | Netlify CLI. Deploy sites, manage env vars, run local dev servers. `--json` flag on deploy and env commands for structured output. |
 
 ## Storage & Sync
 
